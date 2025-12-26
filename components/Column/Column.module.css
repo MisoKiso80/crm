@@ -1,0 +1,35 @@
+.column {
+    background: var(--column-bg);
+    border-radius: 12px;
+    padding: 16px;
+    min-width: 280px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.count {
+    background: var(--background);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+}
+
+.droppableArea {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 100px;
+    /* target area for empty columns */
+}

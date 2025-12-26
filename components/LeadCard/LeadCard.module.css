@@ -1,0 +1,84 @@
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 8px;
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    user-select: none;
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -1px rgb(0 0 0 / 0.06);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.dragHandle {
+    background: transparent;
+    border: none;
+    cursor: grab;
+    color: var(--muted);
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.dragHandle:hover {
+    background: var(--background);
+    color: var(--foreground);
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+.company {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.tag {
+    background: var(--tag-bg);
+    color: var(--tag-fg);
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.footer {
+    border-top: 1px solid var(--card-border);
+    margin-top: 8px;
+    padding-top: 8px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.date {
+    font-size: 0.7rem;
+    color: var(--muted);
+}

@@ -1,0 +1,15 @@
+.board {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 16px;
+    height: calc(100vh - 140px);
+    /* rough estimate including header/toolbar */
+    align-items: flex-start;
+}
+
+.dragOverlay {
+    cursor: grabbing;
+    opacity: 0.8;
+    transform: rotate(3deg);
+}

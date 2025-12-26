@@ -1,0 +1,184 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Johnson",
+    "company": "TechCorp",
+    "value": 5000,
+    "status": "New",
+    "tags": [
+      "High Priority"
+    ],
+    "createdAt": "2025-12-26T12:12:15.454Z",
+    "updatedAt": "2025-12-26T12:12:15.454Z",
+    "history": [],
+    "email": "alice@techcorp.com"
+  },
+  {
+    "id": "2",
+    "name": "Bob Smith",
+    "company": "SmallBiz Inc",
+    "value": 1200,
+    "status": "Contacted",
+    "tags": [
+      "Warm"
+    ],
+    "createdAt": "2025-12-26T12:12:15.454Z",
+    "updatedAt": "2025-12-26T12:12:15.454Z",
+    "history": [],
+    "email": "bob@smallbiz.com"
+  },
+  {
+    "id": "l1y2s7n9lrih8ky0obip",
+    "name": "Sarah Miller",
+    "company": "Quantum Soft",
+    "email": "sarah.miller@quantumsoft.com",
+    "value": 29044,
+    "status": "Lost",
+    "tags": [
+      "Enterprise",
+      "Warm",
+      "SMB"
+    ],
+    "createdAt": "2025-12-10T18:35:57.785Z",
+    "updatedAt": "2025-12-19T05:36:12.596Z",
+    "notes": "Auto-generated lead.",
+    "history": []
+  },
+  {
+    "id": "5nmki6hkhad0wjtezp9aq2l",
+    "name": "Nancy Jones",
+    "company": "Prime Logistics",
+    "email": "nancy.jones@primelogistics.com",
+    "value": 27379,
+    "status": "Qualified",
+    "tags": [
+      "SMB",
+      "VIP"
+    ],
+    "createdAt": "2025-12-11T04:04:03.073Z",
+    "updatedAt": "2025-12-22T13:35:36.153Z",
+    "notes": "Auto-generated lead.",
+    "history": [
+      {
+        "id": "1jd34bh6p075babcacce8058",
+        "field": "status",
+        "oldValue": "Contacted",
+        "newValue": "Qualified",
+        "timestamp": "2025-12-22T13:35:36.153Z"
+      }
+    ]
+  },
+  {
+    "id": "jfbtznomr2x3qtcwrugaj",
+    "name": "Ashley Martinez",
+    "company": "Pioneer Tech",
+    "email": "ashley.martinez@pioneertech.com",
+    "value": 45299,
+    "status": "Contacted",
+    "tags": [
+      "SMB",
+      "Warm",
+      "High Value"
+    ],
+    "createdAt": "2025-11-25T14:45:17.777Z",
+    "updatedAt": "2025-12-19T10:07:00.871Z",
+    "notes": "Auto-generated lead.",
+    "history": []
+  },
+  {
+    "id": "fvyhme5yqb72omv9oatses",
+    "name": "Thomas Moore",
+    "company": "Innnovate Ltd",
+    "email": "thomas.moore@innnovateltd.com",
+    "value": 1906,
+    "status": "Won",
+    "tags": [
+      "Warm"
+    ],
+    "createdAt": "2025-11-26T10:25:56.896Z",
+    "updatedAt": "2025-12-20T08:14:59.903Z",
+    "notes": "Auto-generated lead.",
+    "history": []
+  },
+  {
+    "id": "iftynzf88xpl6vfwhqgxqc",
+    "name": "Jessica Moore",
+    "company": "Alpha Industries",
+    "email": "jessica.moore@alphaindustries.com",
+    "value": 45208,
+    "status": "Lost",
+    "tags": [],
+    "createdAt": "2025-11-23T08:49:22.852Z",
+    "updatedAt": "2025-12-26T12:30:29.237Z",
+    "notes": "Auto-generated lead.",
+    "history": [
+      {
+        "id": "47616161-8f7b-43b2-9408-ddaf8dfb8d4e",
+        "field": "status",
+        "oldValue": "Won",
+        "newValue": "Lost",
+        "timestamp": "2025-12-26T12:30:29.237Z"
+      }
+    ]
+  },
+  {
+    "id": "yzhjxfa6kvlbma9za6a4ig",
+    "name": "David Moore",
+    "company": "Pioneer Tech",
+    "email": "david.moore@pioneertech.com",
+    "value": 36991,
+    "status": "Qualified",
+    "tags": [
+      "International",
+      "Warm"
+    ],
+    "createdAt": "2025-11-26T06:53:52.188Z",
+    "updatedAt": "2025-12-20T13:03:57.778Z",
+    "notes": "Auto-generated lead.",
+    "history": []
+  },
+  {
+    "name": "Michal Kissimon",
+    "company": "test company",
+    "email": "mk@mk.sk",
+    "value": 10000,
+    "status": "Won",
+    "tags": [
+      "Test"
+    ],
+    "notes": "",
+    "id": "0df86e53-d526-4f1d-92c1-d4bcd63e1a64",
+    "createdAt": "2025-12-26T12:32:10.336Z",
+    "updatedAt": "2025-12-26T12:32:44.098Z",
+    "history": [
+      {
+        "id": "7722a35e-6605-4ebe-b814-9038aa512ff7",
+        "field": "status",
+        "oldValue": "Qualified",
+        "newValue": "Won",
+        "timestamp": "2025-12-26T12:32:44.098Z"
+      },
+      {
+        "id": "daf08c08-83a9-4ea0-8190-4ab59af3112f",
+        "field": "status",
+        "oldValue": "Contacted",
+        "newValue": "Qualified",
+        "timestamp": "2025-12-26T12:32:41.164Z"
+      },
+      {
+        "id": "c5178082-c274-4dcf-9e0f-04156f3b6f9c",
+        "field": "status",
+        "oldValue": "New",
+        "newValue": "Contacted",
+        "timestamp": "2025-12-26T12:32:36.826Z"
+      },
+      {
+        "id": "23aaae43-cf20-4377-940c-dcf12173c12b",
+        "field": "meta",
+        "oldValue": null,
+        "newValue": "Created",
+        "timestamp": "2025-12-26T12:32:10.336Z"
+      }
+    ]
+  }
+]
